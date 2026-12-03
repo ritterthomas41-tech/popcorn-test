@@ -174,15 +174,12 @@
     if (window.__bloc) barre.style.setProperty('--bloc', 'url(' + window.__bloc + ')');
     for (var i = 0; i < N; i++) { var b = document.createElement('b'); barre.appendChild(b); cases.push(b); }
     window.__progres = function (p) { var n = Math.min(N, Math.floor(p * N + 0.001)); for (var i = 0; i < n; i++) if (!cases[i].classList.contains('plein')) cases[i].classList.add('plein'); };
-    var ASTUCES = [
-      'Cook the noodles until the gauge turns green',
-      'Broth first, then noodles, then toppings',
-      'Check the order ticket before you serve',
-      'A wrong bowl? Throw it in the bucket',
-      'The stall is open from 10 pm to 6 am',
-      'Grandma never closed the stall. Never.'
-    ];
-    var el = document.getElementById('astuce'), k = Math.floor(Math.random() * ASTUCES.length);
+    // 03/12 soir (SA demande : « sur l'écran de chargement, retire toutes les phrases qui étaient à la base sur ramen ») : les 6 astuces
+    // du ramen sont retirees ; liste vide = pas de ligne d astuce
+    var ASTUCES = [];
+    var el = document.getElementById('astuce');
+    if (!ASTUCES.length) { el.style.display = 'none'; return; }
+    var k = Math.floor(Math.random() * ASTUCES.length);
     el.textContent = ASTUCES[k];
     var minuterie = setInterval(function () {
       if (!el.isConnected) { clearInterval(minuterie); return; }
@@ -209,13 +206,13 @@
       } catch (e) { return Promise.resolve(); }
     }
     cgInit().then(function () { return createUnityInstance(canvas, {
-      dataUrl: 'Build/58076d55d153594455be5a499c149e03.data.unityweb',
+      dataUrl: 'Build/654cd02edb0939f0dd7f3a24e10b83c9.data.unityweb',
       frameworkUrl: 'Build/410d7af5a1012595547410e6ef8bf204.framework.js.unityweb',
       codeUrl: 'Build/8ff26d82fe19408e9857e9b1567d5c30.wasm.unityweb',
       streamingAssetsUrl: 'StreamingAssets',
       companyName: "Game and Disc",
       productName: "Popcorn",
-      productVersion: "03/12 19:43",
+      productVersion: "03/12 19:59",
       matchWebGLToCanvasSize: true,
       devicePixelRatio: Math.min(window.devicePixelRatio || 1, /Android|iPhone|iPad|iPod|Mobi/i.test(navigator.userAgent) ? 1.5 : 2),   // 22/11 : 1,5 sur telephone (fluidite)
     }, p => { window.__progres(p); }); })
