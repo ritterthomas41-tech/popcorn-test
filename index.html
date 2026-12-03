@@ -188,7 +188,7 @@
     }, 3500);
   })();
   </script>
-  <script src="Build/0868d09260a2f4bb29ddd37d9a03d332.loader.js"></script>
+  <script src="Build/c5324f6d0e8d5bc004e7319385086b38.loader.js"></script>
   <script>
     const canvas = document.querySelector('#unity-canvas');
     // 23/11 : le kit CrazyGames s'initialise AVANT le jeu (la sauvegarde lit son module de donnees des le lancement).
@@ -206,13 +206,13 @@
       } catch (e) { return Promise.resolve(); }
     }
     cgInit().then(function () { return createUnityInstance(canvas, {
-      dataUrl: 'Build/2f2535a537ab523e3b53d132a04d3f9e.data.unityweb',
+      dataUrl: 'Build/725579d678c3201a08b574a4400ed3ce.data.unityweb',
       frameworkUrl: 'Build/410d7af5a1012595547410e6ef8bf204.framework.js.unityweb',
-      codeUrl: 'Build/4b443120f7b23c20d1a56e833cc19671.wasm.unityweb',
+      codeUrl: 'Build/ca825bfcba9480305179896e5277c920.wasm.unityweb',
       streamingAssetsUrl: 'StreamingAssets',
       companyName: "Game and Disc",
       productName: "Popcorn",
-      productVersion: "03/12 20:03",
+      productVersion: "03/12 20:10",
       matchWebGLToCanvasSize: true,
       devicePixelRatio: Math.min(window.devicePixelRatio || 1, /Android|iPhone|iPad|iPod|Mobi/i.test(navigator.userAgent) ? 1.5 : 2),   // 22/11 : 1,5 sur telephone (fluidite)
     }, p => { window.__progres(p); }); })
