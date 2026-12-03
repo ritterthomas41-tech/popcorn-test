@@ -206,13 +206,13 @@
       } catch (e) { return Promise.resolve(); }
     }
     cgInit().then(function () { return createUnityInstance(canvas, {
-      dataUrl: 'Build/29b198b55667a02dc25ea88a667c9223.data.unityweb',
+      dataUrl: 'Build/daab53ec4a0fb7b6fe1c17433a0be4ac.data.unityweb',
       frameworkUrl: 'Build/410d7af5a1012595547410e6ef8bf204.framework.js.unityweb',
-      codeUrl: 'Build/5c856a3b696887c89b9dbc8706855205.wasm.unityweb',
+      codeUrl: 'Build/45e44b075c4ee65f473fe7313490803f.wasm.unityweb',
       streamingAssetsUrl: 'StreamingAssets',
       companyName: "Game and Disc",
       productName: "Popcorn",
-      productVersion: "04/12 00:18",
+      productVersion: "04/12 00:20",
       matchWebGLToCanvasSize: true,
       devicePixelRatio: Math.min(window.devicePixelRatio || 1, /Android|iPhone|iPad|iPod|Mobi/i.test(navigator.userAgent) ? 1.5 : 2),   // 22/11 : 1,5 sur telephone (fluidite)
     }, p => { window.__progres(p); }); })
